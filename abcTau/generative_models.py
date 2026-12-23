@@ -462,7 +462,6 @@ def oneTauOU_gammaSpikes_withDispersion(theta, deltaT, binSize, T, numTrials, da
     # setting the params of OU
     v = 1
     D1 = v/tau1
-    D2 = v/tau2
     ou_std =  np.sqrt(data_var - disp*data_mean)/binSize # law of total variance 
     ou_mean = data_mean/binSize # law of total expectation
     binsData =  np.arange(0, T + binSize, binSize)
@@ -521,7 +520,6 @@ def oneTauOU_gaussianSpikes_withDispersion(theta, deltaT, binSize, T, numTrials,
     # setting the params of OU
     v = 1
     D1 = v/tau1
-    D2 = v/tau2
     ou_std =  np.sqrt(data_var - disp*data_mean)/binSize # law of total variance  
     ou_mean = data_mean//binSize # law of total expectation 
     binsData =  np.arange(0, T + binSize, binSize)
