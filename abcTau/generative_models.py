@@ -523,7 +523,7 @@ def oneTauOU_gaussianSpikes_withDispersion(theta, deltaT, binSize, T, numTrials,
     D1 = v/tau1
     D2 = v/tau2
     ou_std =  np.sqrt(data_var - disp*data_mean)/binSize # law of total variance  
-    ou_mean = data_mean//binSize # law of total expectation 
+    ou_mean = data_mean/binSize # law of total expectation
     binsData =  np.arange(0, T + binSize, binSize)
     numBinData = len(binsData)-1
     
